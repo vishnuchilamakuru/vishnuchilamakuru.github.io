@@ -1,0 +1,12 @@
+# vishnuchilamakuru.github.io
+
+My profile site. Static pages, no build step.
+
+- `index.html`: live projects, writing and contact links.
+- `about/index.html`: current role, experience and skills, at `/about/`.
+- `assets/site.css` and `assets/site.js`: styles and theme button, shared by both pages.
+- Only released projects are listed. To add one, copy an `<article class="card link">` in the "Live now" section of `index.html`, put a 1000x500 image in `assets/`, and update the `ls ~/projects` list in the hero.
+- Category colours are the `c-dev`, `c-mac`, `c-learn` and `c-play` classes.
+- Preview: `python3 -m http.server 8792`, then open http://localhost:8792.
+
+Font: JetBrains Mono, under the SIL Open Font License (see `assets/OFL-NOTICE.txt`).
