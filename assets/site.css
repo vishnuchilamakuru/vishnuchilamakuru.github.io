@@ -131,3 +131,11 @@ footer { margin-top: clamp(64px, 9vw, 110px); border-top: 1px solid var(--line);
   .skills dt { position: static; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } h1 .cur { animation: none; } }
+
+/* Analytics choice, only added to the page when analytics.js has an ID */
+.ask { position: fixed; z-index: 20; left: 20px; bottom: 20px; width: min(380px, calc(100vw - 40px)); padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 30px rgb(0 0 0 / .18); }
+.ask[hidden] { display: none; }
+.ask p { color: var(--muted); font-size: .84rem; margin-top: 8px; }
+.ask .btns { margin-top: 14px; }
+.ask .btn { font-family: inherit; cursor: pointer; }
+footer button { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
